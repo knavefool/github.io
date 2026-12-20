@@ -1,0 +1,339 @@
+/* =======================================================
+   john-barrymore-capstone: styles.css
+   Created by: John Barrymore
+   Mobile first: these styles are for phones. Wider screens
+   get their changes in the media queries at the end.
+   ======================================================= */
+
+/* ----- 1. Base (done for you) ----- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+
+body {
+  margin: 0;
+  font-family: Raleway, sans-serif;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #EFE6E0;
+}
+
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+
+
+/* ----- 2. Fonts and colors ----- */
+
+h1, h2, h3, h4 {
+  font-family: "Josefin Sans", sans-serif;
+}
+
+
+/* ----- 3. Header and menu ----- */
+
+.site-header {
+  background-color: #CE1CC3;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #ffffff;
+}
+
+.site-header a:hover, .site-header a:focus-visible {
+  color: #000000;
+  text-decoration: underline;
+}
+
+.logo {
+ display: flex;
+  color: #ffffff;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.15rem;
+  text-decoration: none;
+}
+
+
+
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  margin: 0 12px;
+}
+
+nav a {
+  color: #ffffff;
+  font-size: 1rem;
+  letter-spacing: 0.15rem;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: #000000;
+  text-decoration: underline;
+}
+
+/* ----- 4. Drama page ----- */
+
+
+
+/* ----- 5. tech page ----- */
+
+.cv-table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 0px;
+}
+
+.td-sectionhead{
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.15rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.td-job{
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.15rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.td-jobdate{
+  font-family: "Raleway", sans-serif;
+  font-size: 1.0rem;
+  letter-spacing: 0.15rem;
+  font-weight: bold;
+  font-style: italic;
+  padding-left: 2rem;
+
+}
+
+.td-jobproject{
+  font-family: "Raleway", sans-serif;
+  font-size: 1.0rem;
+  letter-spacing: 0.1rem;
+  font-weight: normal;
+  font-style: italic;
+
+}
+.td-workplace{
+  font-family: "Raleway", sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.15rem;
+  font-weight: bold;
+  padding-left: 2rem;
+
+}
+
+.td-date{
+  font-family: "Raleway", sans-serif;
+  font-size: 1.0rem;
+  letter-spacing: 0.15rem;
+  font-weight: bold;
+  font-style: italic;
+  padding-left: 4rem;
+
+}
+
+.td-project{
+  font-family: "Raleway", sans-serif;
+  font-size: 1.0rem;
+  letter-spacing: 0.1rem;
+  font-weight: normal;
+  font-style: italic;
+  padding-left: 2rem;
+}
+
+.td-description{
+  font-family: "Raleway", sans-serif;
+  font-size: 1.0rem;
+  letter-spacing: 0.1rem;
+  font-weight: normal;
+}
+
+
+/* ----- 6. Form ----- */
+
+/* =======================================================
+   LAB 05: Form basics (done for you)
+   ======================================================= */
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0 0 32px;
+  padding: 0;
+  border: 0;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.form-note,
+.hint {
+  margin: 0 0 8px;
+  color: #5c564e;
+  font-size: 0.9rem;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: 20px;
+  min-height: 0;
+  height: 20px;
+  margin: 0;
+  accent-color: #46523a;
+}
+
+.option small {
+  display: block;
+  color: #5c564e;
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+ /* outline: 3px solid #46523a; */
+ outline: 3px solid #df2dd4;
+  outline-offset: 2px;
+}
+
+.contact-form {
+  padding: 32px 24px;
+  border: 1px solid #333333;
+  border-radius: 16px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(45, 42, 38, 0.06);
+}
+
+legend {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 0 0 10px;
+  border-bottom: 1px solid #e3dbd0;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 1.375rem;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+/*
+input, select, textarea {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid #8a8178;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #2d2a26;
+}
+  */
+
+input:user-invalid, select:user-invalid, textarea:user-invalid {
+  border: 2px solid #b41880;
+  background-color: #fef3f2;
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.option:has(input:checked) {
+  border-color: #333333;
+  background-color: #ffffff;
+  box-shadow: inset 0 0 0 1px #46523a;
+}
+
+.option label {
+  flex: 1;
+  margin: 0;
+  padding: 14px 0;
+  cursor: pointer;
+}
+
+.form-message {
+  margin: 0 0 20px;
+  padding: 14px 18px;
+/*  border-left: 4px solid #2f7d4f; */
+  border-radius: 8px;
+  background-color: #EFE6E0;
+  color: #222222;
+}
+
+.form-message:empty {
+  display: none;
+}
+
+/* ----- 7. Footer ----- */
+
+.site-footer {
+  background-color: #CE1CC3;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px;
+  font-size: 1rem;
+}
+
+
+/* ----- 8. Tablets and larger ----- */
+@media (min-width: 600px) {
+
+}
+
+/* ----- 9. Desktops ----- */
+@media (min-width: 900px) {
+
+}

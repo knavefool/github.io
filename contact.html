@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | John Blyth Barrymore</title>
+  <meta name="description" content="CV for John Blyth Barrymore.">
+  <!-- Part B: paste your Google Fonts link tags below this line. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel=“stylesheet”>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+ 
+  <header class="site-header">
+   <!-- <img class="logo" src="images/logo-transparent.gif" style="padding-top: 16px; padding-left: 16px;" alt="John Blyth Barrymore logo"> -->
+    <a class="logo" href="index.html"><h3>John Blyth Barrymore</h3></a>
+    <nav aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tech.html">Technology</a></li>
+        <li><a href="drama.html">Drama</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1>Contact</h1>
+      <p>Leave your contact information here and I will get back to you as soon as possible.</p>
+    </section>
+
+  
+
+    <!-- Part E: build your form below this line. -->
+
+  
+
+        <!-- =====================================================
+             LAB 05: Build the trip request form below this line
+             ===================================================== -->
+
+<p class="form-message" id="form-message" role="status"></p>
+
+<div class="contact-form-container">
+  <form class="contact-form" action="#" method="get">
+  <fieldset>
+    <legend>Contact Information</legend>
+     <div class="field">
+      <label for="first-name">First name (required)</label>
+      <input type="text" id="first-name" name="first-name" autocomplete="given-name" required>
+    </div>
+    <div class="field">
+      <label for="last-name">Last name (required)</label>
+      <input type="text" id="last-name" name="last-name" autocomplete="family-name" required>
+    </div>
+  <div class="field">
+    <label for="email">Email (required)</label>
+    <input type="email" id="email" name="email" autocomplete="email" required>
+  </div>
+    <div class="field">
+    <label for="phone">Phone</label>
+    <input type="tel" id="phone" name="phone" autocomplete="tel">
+  </div>
+  </fieldset>
+
+  <fieldset>
+  <legend>Preferred Contact Method</legend>
+    <div class="choices">
+    <div class="option">
+      <input type="radio" id="method-phone" name="method" value="phone" required>
+      <label for="method-phone">Telephone</label>
+      <input type="radio" id="method-email" name="method" value="email">
+      <label for="method-email">Email</label>
+    </div>
+  </div>
+  </fieldset>
+  <fieldset>
+  <legend>Preferred Contact Time</legend>
+  <div class="choices">
+    <div class="option">
+      <input type="checkbox" id="time-morning" name="time" value="time-morning">
+      <label for="time-morning">Morning</label>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="time-afternoon" name="time" value="time-afternoon">
+      <label for="time-afternoon">Afternoon</label>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="time-evening" name="time" value="time-evening">
+      <label for="time-evening">Evening</label>
+    </div>
+  </div>
+</fieldset>
+
+<fieldset>
+ <legend>Notes</legend>
+<div class="field">
+  <label for="notes">Send me a note</label>
+  <p class="hint" id="notes-hint">Up to 700 characters</p>
+  <textarea id="notes" name="notes" rows="4" maxlength="700" aria-describedby="notes-hint"></textarea>
+</div>
+</fieldset>
+
+  <button type="submit">Send Contact Information</button>
+</form>
+</div>
+</main>
+
+ <footer class="site-footer">
+    <p>&copy; 2026 John Blyth Barrymore. Created by John Blyth Barrymore.</p>
+  </footer>
+  
+  <script src="js/script.js"></script>
+</body>
+</html>
